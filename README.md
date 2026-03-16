@@ -14,8 +14,8 @@
 <p><strong>arXiv 2026</strong></p>
 
 <p>
-  <a href="https://arxiv.org/abs/TODO"><img src="https://img.shields.io/badge/ArXiv-TODO-red" alt="ArXiv"></a>
-  <a href="https://chenyangzhu1.github.io/MoKus"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2603.12743"><img src="https://img.shields.io/badge/ArXiv-2603.12743-b31b1b.svg" alt="ArXiv"></a>
+  <a href="https://chenyangzhu1.github.io/MoKus/"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
   <a href="https://huggingface.co/datasets/zcaoyao/KnowCusBench"><img src="https://img.shields.io/badge/%F0%9F%A4%97-KnowCusBench-green" alt="Dataset"></a>
 </p>
 
@@ -36,7 +36,7 @@ Concept customization typically binds *rare tokens* to a target concept. Unfortu
 
 ## News
 
-- **[2026.3.13]**: Released the paper, project page, and codebase.
+- **[2026.03.13]**: Released the paper on arXiv ([2603.12743](https://arxiv.org/abs/2603.12743)), project page, and codebase.
 
 ## Getting Started
 
@@ -143,7 +143,12 @@ python inference.py \
 
 ## Citation
 ```bibtex
-TODO
+@article{zhu2026mokus,
+  title={MoKus: Leveraging Cross-Modal Knowledge Transfer for Knowledge-Aware Concept Customization},
+  author={Zhu, Chenyang and Li, Hongxiang and Li, Xiu and Chen, Long},
+  journal={arXiv preprint arXiv:2603.12743},
+  year={2026}
+}
 ```
 
 ## Acknowledgements
