@@ -11,7 +11,7 @@
   <a href="https://zjuchenlong.github.io/">Long Chen</a>
 </p>
 
-<p><strong>arXiv 2026</strong></p>
+<p><strong>ECCV 2026</strong></p>
 
 <p>
   <a href="https://arxiv.org/abs/2603.12743"><img src="https://img.shields.io/badge/ArXiv-2603.12743-b31b1b.svg" alt="ArXiv"></a>
@@ -37,6 +37,7 @@ Concept customization typically binds *rare tokens* to a target concept. Unfortu
 ## News
 
 - **[2026.03.13]**: Released the paper on arXiv ([2603.12743](https://arxiv.org/abs/2603.12743)), project page, and codebase.
+- **[2026.06.18]**: MoKus is accepted by ECCV 2026!
 
 ## Getting Started
 
